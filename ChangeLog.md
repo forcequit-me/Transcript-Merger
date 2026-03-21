@@ -4,6 +4,13 @@ All notable changes to Transcript Merger are documented here.
 
 ---
 
+## [1.5.3] - 2025-03-21
+
+### Added
+- **About Modal Video**: Embedded YouTube overview video in the About modal, displayed between the hero section and feature cards
+
+---
+
 ## [1.5.2] - 2025-12-18
 
 ### Changed
