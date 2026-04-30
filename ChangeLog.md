@@ -37,7 +37,6 @@ All notable changes to Transcript Merger are documented here.
 - **SEO Optimization**: Comprehensive SEO metadata including Open Graph, Twitter Cards, and structured data (`0335487`)
 - **CSV Export**: Export transcripts as comma-separated values for spreadsheet applications
 - **JSON Export**: Export transcripts as structured JSON data for programmatic use
-- **Support/Donation Button**: Gumroad integration with support buttons in footer and About modal (`c77ae03`)
 
 ### Changed
 - Enhanced modal section heading styles with responsive adjustments (`b583a3b`)

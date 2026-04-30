@@ -64,7 +64,6 @@
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/lucide/latest/umd/lucide.min.js"></script>
-    <script src="https://gumroad.com/js/gumroad.js"></script>
     <style>
         [data-icon] {
             display: inline-block;
@@ -510,62 +509,58 @@
             width: 16px;
             height: 16px;
         }
-        
-        /* Support/Donate Button - Footer (compact) */
+
+        /* Support/Donate Link - Footer */
         .support-btn {
-            display: flex;
+            display: inline-flex;
             align-items: center;
             gap: 0.5rem;
-            padding: 0.5rem 1rem;
-            background: linear-gradient(135deg, #ec4899, #f43f5e);
-            color: white !important;
+            padding: 0;
+            background: none;
+            border: none;
+            color: #94a3b8 !important;
             font-weight: 600;
             font-size: 0.875rem;
-            border-radius: 8px;
-            border: none;
             cursor: pointer;
-            transition: all 0.2s ease;
+            transition: color 0.2s ease, transform 0.2s ease;
             text-decoration: none !important;
         }
         .support-btn:hover {
-            background: linear-gradient(135deg, #db2777, #e11d48);
+            color: #f8fafc !important;
             transform: translateY(-2px);
             text-decoration: none !important;
         }
-        
-        /* Support/Donate Button - Modal (larger, prominent) */
+        .support-btn svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        /* Support/Donate Link - Modal */
         .support-btn-modal {
             display: inline-flex;
             align-items: center;
             justify-content: center;
             gap: 0.5rem;
-            padding: 0.75rem 1.5rem;
-            background: linear-gradient(135deg, #ec4899, #f43f5e);
-            color: white !important;
+            padding: 0;
+            background: none;
+            border: none;
+            color: #94a3b8 !important;
             font-weight: 600;
             font-size: 1rem;
-            border-radius: 10px;
-            border: none;
             cursor: pointer;
-            transition: all 0.2s ease;
+            transition: color 0.2s ease, transform 0.2s ease;
             text-decoration: none !important;
-            box-shadow: 0 4px 14px rgba(236, 72, 153, 0.4);
         }
         .support-btn-modal:hover {
-            background: linear-gradient(135deg, #db2777, #e11d48);
+            color: #f8fafc !important;
             transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(236, 72, 153, 0.5);
             text-decoration: none !important;
         }
-        
-        /* Override Gumroad default button styles */
-        .gumroad-button {
-            background: none !important;
-            box-shadow: none !important;
-            border: none !important;
-            outline: none !important;
+        .support-btn-modal svg {
+            width: 18px;
+            height: 18px;
         }
-        
+
         /* Site Footer */
         .site-footer {
             margin-top: 2rem;
@@ -1648,7 +1643,12 @@
                     About
                 </button>
                 <div class="footer-divider"></div>
-                <a class="gumroad-button support-btn" href="https://forcequit.gumroad.com/l/vkahtw" data-gumroad-overlay-checkout="true" target="_blank" rel="noopener">Support me on</a>
+                <a class="support-btn" href="https://www.patreon.com/cw/ForceQuit" target="_blank" rel="noopener">
+                    <svg viewBox="0 0 1080 1080" fill="currentColor" aria-hidden="true">
+                        <path d="M1033.05,324.45c-0.19-137.9-107.59-250.92-233.6-291.7c-156.48-50.64-362.86-43.3-512.28,27.2C106.07,145.41,49.18,332.61,47.06,519.31c-1.74,153.5,13.58,557.79,241.62,560.67c169.44,2.15,194.67-216.18,273.07-321.33c55.78-74.81,127.6-95.94,216.01-117.82C929.71,603.22,1033.27,483.3,1033.05,324.45z"/>
+                    </svg>
+                    Support on Patreon
+                </a>
             </div>
             
             <!-- Privacy Badge -->
@@ -1772,7 +1772,12 @@
                             </svg>
                         </a>
                     </div>
-                    <a class="gumroad-button support-btn-modal" href="https://forcequit.gumroad.com/l/vkahtw" data-gumroad-overlay-checkout="true" target="_blank" rel="noopener" style="margin-top: 1.25rem;">Support me on</a>
+                    <a class="support-btn-modal" href="https://www.patreon.com/cw/ForceQuit" target="_blank" rel="noopener" style="margin-top: 2rem;">
+                        <svg viewBox="0 0 1080 1080" fill="currentColor" aria-hidden="true">
+                            <path d="M1033.05,324.45c-0.19-137.9-107.59-250.92-233.6-291.7c-156.48-50.64-362.86-43.3-512.28,27.2C106.07,145.41,49.18,332.61,47.06,519.31c-1.74,153.5,13.58,557.79,241.62,560.67c169.44,2.15,194.67-216.18,273.07-321.33c55.78-74.81,127.6-95.94,216.01-117.82C929.71,603.22,1033.27,483.3,1033.05,324.45z"/>
+                        </svg>
+                        Support me on Patreon
+                    </a>
                 </div>
 
                 <!-- Demo Files Section -->

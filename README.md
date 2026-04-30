@@ -135,8 +135,7 @@ No installation required.
 ## Feedback & Support
 Access the **About** menu within the application to find links to my social media channels for updates, feedback, and feature requests.
 
-If you find this tool useful, consider [supporting my work on Gumroad or Patreon](https://forcequit.gumroad.com/l/donate) ☕
-(Patreon: https://www.patreon.com/ForceQuit) ☕
+If you find this tool useful, consider [supporting my work on Patreon](https://www.patreon.com/cw/ForceQuit) ☕
 
 ## Connect
 
